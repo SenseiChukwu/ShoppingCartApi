@@ -1,0 +1,6 @@
+- Implemented classes(removed string handling for OOP.
+    - Stronger type definitions for consistency.
+- Logic broken-down into methods for reusability.
+- Seperation of concerns for services.
+- Abstractions/DI for scalability.
+- Defensive programming for potential error cases.
